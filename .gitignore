@@ -1,0 +1,7 @@
+logs/
+envs/
+.env
+__pycache__/
+*.pyc
+venv/
+nginx/conf.d/*.conf
